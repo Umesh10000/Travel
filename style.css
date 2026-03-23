@@ -988,6 +988,14 @@ footer {
     margin-left: auto;
   }
 
+  #menu-toggle:checked ~ .navbar .nav-links {
+    display: flex;
+  }
+
+  #menu-toggle:checked ~ .navbar .nav-buttons {
+    display: flex;
+  }
+
   .nav-links {
     display: none;
     flex-direction: column;
